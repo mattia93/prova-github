@@ -12,6 +12,6 @@ public class Utente{
 
     public String creaCodiceFiscale(){
         // Implementazione semplice del codice fiscale
-        return this.nome + this.cognome;
+        return this.nome.substring(0,4) + this.cognome.substring(0,4);
     }
 }
